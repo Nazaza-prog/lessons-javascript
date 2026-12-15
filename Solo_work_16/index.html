@@ -1,10 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Gaze - Запис на спостереження</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<main class="card">
+    <p class="brand">STAR GAZE</p>
+    <h1>Запис на нічне спостереження</h1>
+    <p class="subtitle">Залиш заявку, і ми покажемо тобі зорі через телескоп.</p>
 
+    <form id="request-form" novalidate>
+        <div class="field">
+            <label for="username">Ім'я користувача</label>
+            <input id="username" type="text" placeholder="Наприклад, Vova">
+            <small id="username-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label for="email">Електронна пошта</label>
+            <input id="email" type="email" placeholder="name@gmail.com">
+            <small id="email-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label for="object">Об'єкт спостереження</label>
+            <input id="object" type="text" placeholder="Наприклад, Велика Ведмедиця">
+            <small id="object-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label for="code">Код заявки</label>
+            <input id="code" type="text" placeholder="Наприклад, SG67" maxlength="4">
+            <small id="code-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label class="terms"><input id="terms" type="checkbox"> Погоджуюся з правилами спостережень</label>
+            <small id="terms-error" class="error"></small>
+        </div>
+
+        <button class="submit" type="submit">Записатися до зірочок</button>
+        <p id="result"></p>
+    </form>
+</main>
+<script src="script.js"></script>
 </body>
 </html>
